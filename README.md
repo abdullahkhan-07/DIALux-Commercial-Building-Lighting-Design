@@ -85,7 +85,6 @@ Both floors give identical results to within ±5 lx.
 ├── dialux/
 │   └── Lab11_OEL_Commercial_Office_Building.evo   # DIALux evo project (open with DIALux evo 14+)
 ├── report/
-│   ├── EE-359_Lab11_OEL_Report.pdf / .docx        # Group lab report
 │   ├── DIALux_Calculation_Report.pdf              # Full DIALux documentation export (135 pages)
 │   └── Project_Summary_Slides.pdf                 # 10-slide visual summary
 └── images/
@@ -101,7 +100,12 @@ Both floors give identical results to within ±5 lx.
 
 ---
 
-## 👥 Team
-**Abdullah Khan · Ubaid Shahid · Abdullah Rehman · Hunain Zahid**
+## Repository maintainer
 
-*Academic project for learning purposes. Luminaire data from Philips (Signify) via the DIALux catalogue.*
+**Abdullah Khan** · Electrical Engineering, NED University of Engineering & Technology
+
+This repository presents a group lighting design project for EE-359. The model uses Philips (Signify) luminaire data from the DIALux catalogue.
+
+## License
+
+The [MIT License](LICENSE) covers Abdullah Khan’s original contributions. Other contributors retain the rights to their work. Third-party materials, including manufacturer data and catalogue assets, remain subject to their respective terms.
